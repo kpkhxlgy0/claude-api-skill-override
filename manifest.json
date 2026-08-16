@@ -1,0 +1,26 @@
+{
+  "id": "com.kpk.claude-api-skill-override",
+  "name": "Claude API Skill Override",
+  "version": "0.1.0",
+  "githubRepo": "kpkhxlgy0/claude-api-skill-override",
+  "iconUrl": "./icon.png",
+  "description": "Manage the bundled claude-api skill override in Claude Code user settings.",
+  "author": "KPK",
+  "tags": [
+    "skill",
+    "override"
+  ],
+  "minRuntime": "0.2.5",
+  "scope": "both",
+  "main": "index.js",
+  "permissions": [
+    "ipc",
+    "settings",
+    "claude-code-settings"
+  ],
+  "claudeCodeSettings": {
+    "paths": [
+      "skillOverrides.claude-api"
+    ]
+  }
+}

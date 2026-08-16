@@ -1,0 +1,10 @@
+{
+  "name": "kpk-claude-api-skill-override",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test test/*.test.js scripts/compatibility/*.test.mjs",
+    "test:windows": "pwsh -NoProfile -File scripts/test/TweakLink.Tests.ps1"
+  }
+}
